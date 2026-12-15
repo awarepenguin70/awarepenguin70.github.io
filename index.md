@@ -1,104 +1,53 @@
 ---
 layout: default
+title: rahul — voice ai & telephony engineer
+permalink: /
 ---
-
-# hey, i'm rahul! ✿
-
-i'm a backend engineer focused on **voice ai, telephony, and real-time communication**.
-
-i help companies get voice ai into production — building reliable voice agents, connecting them to phone networks and business systems, running real-call evaluations, and making infrastructure fast, scalable, and cost-efficient.
-
-i work across the stack, from speech recognition, llm inference, tts, vad, and turn detection to sip telephony and voice ai evals. my backend roots are in **python and go**.
-
-i also love working alongside developers: talking through architecture, prototyping integrations, and debugging production issues together.
-
----
-
-## ✦ what i work on
-
-- **voice ai & agents** — real-time conversational agents, streaming inference, barge-in, and tool calling.
-- **telephony** — sip trunks, pstn, inbound and outbound calls, routing, transfers, and bridging.
-- **evals & observability** — automated evaluations, regression tests, call traces, and latency metrics.
-- **performance & cost** — prompt caching, context optimization, efficient streaming, and provider optimization.
-- **backend & reliability** — async services, apis, webhooks, event-driven workflows, retries, and safe rollouts.
-
-## ✦ experience
-
-### sense — software engineer
-*full-time*
-
-- built core components of ai receptionist and agent builder, contributing to multiple six-figure enterprise deals.
-- led voice ai infrastructure cost optimization, reducing monthly third-party spend from over $200k to under $60k through tts migrations, prompt caching, and context optimization.
-- architected telephony infrastructure using twilio, livekit, and sip trunking for the migration from retell to livekit, becoming a go-to engineer for telephony.
-- built voice analytics and a snowflake-to-rds rollup pipeline for usage analytics, pricing, and overage tracking.
-- owned production reliability, voice ai architecture, and customer escalations.
-
-### sense — software development engineer intern
-
-- contributed to production voice ai systems, backend integrations, and conversational agent reliability.
-
-### singtel — intern
-
-- worked on chatbot evaluation and conversational ai quality assessment.
-
-[more on linkedin](https://www.linkedin.com/in/rahul-prasad-aiml/)
-
----
-
-## ☾ my little toolbox
-
-<details markdown="1">
-<summary><strong>voice ai & conversational systems</strong></summary>
-
-| area | technologies & concepts |
-| --- | --- |
-| speech | stt, tts, vad, streaming audio |
-| conversation | turn detection, endpointing, barge-in |
-| orchestration | llm inference, tool calling, prompt caching, context management |
-| platforms | livekit agents, retell ai |
-| quality | voice evals, llm evals, regression testing, datadog, grafana |
-
-also exploring speech-to-speech models.
-
-</details>
-
-<details markdown="1">
-<summary><strong>telephony & real-time communication</strong></summary>
-
-| area | technologies & concepts |
-| --- | --- |
-| connectivity | sip, voip, pstn, sip trunking, did numbers, webrtc |
-| call control | routing, forwarding, bridging, warm/cold transfers, dtmf, ivr |
-| integrations | webhooks, media streams, status callbacks |
-| operations | call quality, retries, failover, concurrency |
-| platforms | twilio, livekit, retell ai |
-
-also exploring sms, rcs, and messaging infrastructure.
-
-</details>
-
-<details markdown="1">
-<summary><strong>backend & distributed systems</strong></summary>
-
-| area | technologies & concepts |
-| --- | --- |
-| languages | python, go |
-| concurrency | asyncio, concurrent tasks, backpressure |
-| communication | rest, websockets, webhooks, grpc |
-| architecture | microservices, event-driven systems |
-| data | postgresql, mysql, redis, snowflake |
-| infrastructure | aws, docker, kubernetes |
-| reliability | retries, idempotency, phased rollouts |
-| observability | datadog, grafana, distributed tracing |
-
-</details>
-
----
-
-## let's connect ♡
-
-if you're building something in voice ai or real-time communication, i'd love to hear about it.
-
-[github](https://github.com/awarepenguin70) · [linkedin](https://www.linkedin.com/in/rahul-prasad-aiml/) · [x](https://x.com/awarepenguin70) · [medium](https://medium.com/@rahul004prasad)
-
-*always curious, always building. 🐧*
+<div class="section-wrap">
+  <section class="intro-grid" aria-labelledby="hello-heading">
+    <div class="hero-content">
+      <span class="kicker">software engineer / voice ai / telephony</span>
+      <h1 class="hero-title" id="hello-heading">hey,<br>i'm <span class="stroke">rahul.</span></h1>
+      <p class="hero-copy">i build systems that <strong>listen, think, and talk.</strong><br>real-time voice ai, telephony, and backend engineering — from the first audio frame to the last api call.</p>
+      <div class="hero-actions">
+        <a class="round-arrow" aria-label="explore my work" href="{{ '/work/' | relative_url }}">↗</a>
+        <a class="text-link" href="{{ '/work/' | relative_url }}">explore what i do</a>
+        <a class="text-link" href="{{ '/experience/' | relative_url }}">my experience</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <canvas class="signal-field" aria-hidden="true"></canvas>
+      <div class="orbit-ring" aria-hidden="true"></div>
+      <div class="photo-frame"><img src="{{ '/assets/img/f6dcef028e6ad2e6b2ae5ae4680ee607.jpg' | relative_url }}" alt="a penguin wearing headphones and typing at a computer" fetchpriority="high"></div>
+      <span class="visual-caption">a penguin behind the keyboard / 001</span>
+    </div>
+    <div class="hero-baseline"><span>an independent corner of the internet</span><span>scroll to explore</span></div>
+  </section>
+</div>
+<div class="section-wrap">
+  <section class="statement reveal">
+    <span class="kicker">the short version</span>
+    <h2>engineering that goes <em>beyond the conversation.</em></h2>
+    <p>i work on the full journey of a voice agent: llm orchestration, speech, turn detection, sip and pstn connectivity, evaluation frameworks, and production reliability. i began in backend engineering, and python and go are still my favorite tools.</p>
+  </section>
+</div>
+<div class="section-wrap">
+  <section class="reveal">
+    <div class="feature-heading"><div><span class="kicker">explore the system</span><h2>three worlds.<br>one obsession.</h2></div><span class="meta">/ selected disciplines</span></div>
+    <div class="feature-grid">
+      <a class="feature-card" href="{{ '/work/' | relative_url }}"><span class="number">01 / voice ai</span><span class="card-arrow">↗</span>
+        <div class="card-graphic"><svg viewBox="0 0 300 110" fill="none" aria-hidden="true"><path d="M0 55h40m0 0 9-12 10 25 11-52 11 80 12-68 11 31 8-4 11-22 9 39 11-65 12 89 10-69 11 39 9-25 8 8 11-14 12 28 13-44 11 38 9-21 13 14H300" stroke-width="2"/><path d="M0 84h300" opacity=".13"/><path d="M0 26h300" opacity=".13"/></svg></div>
+        <div><h3>make it<br>sound human.</h3><p>real-time conversational agents, stt, tts, vad, turn detection, streaming, and evals.</p></div>
+      </a>
+      <a class="feature-card" href="{{ '/work/' | relative_url }}"><span class="number">02 / telephony</span><span class="card-arrow">↗</span>
+        <div class="card-graphic"><svg viewBox="0 0 300 110" fill="none" stroke-width="1" aria-hidden="true"><circle cx="150" cy="55" r="13"/><circle cx="150" cy="55" r="29" opacity=".75"/><circle cx="150" cy="55" r="47" opacity=".5"/><circle cx="150" cy="55" r="67" opacity=".3"/><circle cx="150" cy="55" r="89" opacity=".2"/><path d="M15 55h270M150 0v110" opacity=".12"/><circle cx="150" cy="55" r="3" fill="#eee" stroke="none"/></svg></div>
+        <div><h3>connect<br>every call.</h3><p>sip trunking, pstn, voip, routing, transfers, webrtc, twilio, and livekit.</p></div>
+      </a>
+      <a class="feature-card" href="{{ '/toolbox/' | relative_url }}"><span class="number">03 / backend</span><span class="card-arrow">↗</span>
+        <div class="card-graphic"><svg viewBox="0 0 300 110" fill="none" stroke-width="1.5" aria-hidden="true"><rect x="29" y="19" width="72" height="73" rx="1"/><rect x="115" y="19" width="72" height="73" rx="1"/><rect x="201" y="19" width="72" height="73" rx="1"/><path d="M43 40h45M43 52h24M43 64h36M129 40h45M129 52h24M129 64h36M215 40h45M215 52h24M215 64h36" opacity=".8"/></svg></div>
+        <div><h3>ship it.<br>keep it alive.</h3><p>python, go, async services, apis, distributed systems, and production observability.</p></div>
+      </a>
+    </div>
+  </section>
+  <section class="quiet-band reveal"><h3>the best systems feel effortless. the engineering underneath isn't.</h3><a class="round-arrow" href="{{ '/experience/' | relative_url }}" aria-label="see my experience">↗</a></section>
+</div>
