@@ -13,6 +13,9 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script defer src="{{ '/assets/js/portfolio.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script>
+(function(){var img=new Image();img.onload=function(){var c=document.createElement('canvas');c.width=c.height=64;var x=c.getContext('2d');x.beginPath();x.arc(32,32,32,0,Math.PI*2);x.clip();var s=Math.min(img.width,img.height);x.drawImage(img,(img.width-s)/2,(img.height-s)/2,s,s,0,0,64,64);var link=document.querySelector('link[rel="icon"]');link.type='image/png';link.href=c.toDataURL('image/png');};img.src="{{ '/assets/img/f6dcef028e6ad2e6b2ae5ae4680ee607.jpg' | relative_url }}";})();
+</script>
 </head>
 <body class="{% if page.url == '/' %}is-home{% else %}is-inner{% endif %}">
   <a class="skip-link" href="#main">skip to content</a>
@@ -41,11 +44,11 @@
   </nav>
   <main id="main">{{ content }}</main>
   <footer class="site-footer">
-    <div class="footer-top"><span class="footer-mark">◉</span><p>building systems<br>that can listen.</p></div>
+    {% if page.url == '/' %}<div class="footer-top"><span class="footer-mark">◉</span><p>building systems<br>that can listen.</p></div>{% endif %}
     <div class="footer-bottom">
       <span>© {{ 'now' | date: '%Y' }} rahul</span>
       <div><a href="https://github.com/awarepenguin70" target="_blank" rel="noopener noreferrer">github ↗</a><a href="https://www.linkedin.com/in/rahul-prasad-aiml/" target="_blank" rel="noopener noreferrer">linkedin ↗</a><a href="https://x.com/awarepenguin70" target="_blank" rel="noopener noreferrer">x ↗</a><a href="https://medium.com/@rahul004prasad" target="_blank" rel="noopener noreferrer">medium ↗</a></div>
-      <a href="#main" class="back-top">back to top ↑</a>
+      
     </div>
   </footer>
 </body>
