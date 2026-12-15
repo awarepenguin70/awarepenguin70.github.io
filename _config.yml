@@ -1,9 +1,9 @@
-title: rahul prasad
+title: rahul
 description: "a penguin building voice ai, telephony & backend systems."
 url: https://awarepenguin70.github.io
 baseurl: ""
 remote_theme: BDHU/minimalist@f19d6a6ef015ba93c5aee9ce80339e4959b0ffa7
-color-scheme: auto
+color-scheme: dark
 show_downloads: false
 plugins:
   - jekyll-remote-theme
