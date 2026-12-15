@@ -1,0 +1,23 @@
+title: rahul prasad
+description: "a penguin building voice ai, telephony & backend systems."
+url: https://awarepenguin70.github.io
+baseurl: ""
+remote_theme: BDHU/minimalist
+color-scheme: auto
+show_downloads: false
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+sidebar:
+  - name: github
+    icon: '<i class="fa-brands fa-github"></i>'
+    link: https://github.com/awarepenguin70
+  - name: linkedin
+    icon: '<i class="fa-brands fa-linkedin"></i>'
+    link: https://www.linkedin.com/in/rahul-prasad-aiml/
+  - name: x
+    icon: '<i class="fa-brands fa-x-twitter"></i>'
+    link: https://x.com/awarepenguin70
+  - name: medium
+    icon: '<i class="fa-brands fa-medium"></i>'
+    link: https://medium.com/@rahul004prasad
