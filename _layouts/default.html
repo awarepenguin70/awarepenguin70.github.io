@@ -24,7 +24,7 @@
       <a {% if page.url == '/' %}aria-current="page"{% endif %} href="{{ '/' | relative_url }}">home</a>
       <a {% if page.url contains '/work/' %}aria-current="page"{% endif %} href="{{ '/work/' | relative_url }}">work</a>
       <a {% if page.url contains '/experience/' %}aria-current="page"{% endif %} href="{{ '/experience/' | relative_url }}">experience</a>
-      <a {% if page.url contains '/toolbox/' %}aria-current="page"{% endif %} href="{{ '/toolbox/' | relative_url }}">toolbox</a>
+      
       <a {% if page.url contains '/contact/' %}aria-current="page"{% endif %} href="{{ '/contact/' | relative_url }}">contact</a>
     </nav>
     <a class="nav-cta" href="{{ '/contact/' | relative_url }}">let's talk <span aria-hidden="true">↗</span></a>
@@ -34,7 +34,7 @@
     <a href="{{ '/' | relative_url }}">home <span>01</span></a>
     <a href="{{ '/work/' | relative_url }}">work <span>02</span></a>
     <a href="{{ '/experience/' | relative_url }}">experience <span>03</span></a>
-    <a href="{{ '/toolbox/' | relative_url }}">toolbox <span>04</span></a>
+    
     <a href="{{ '/contact/' | relative_url }}">contact <span>05</span></a>
   </nav>
   <main id="main">{{ content }}</main>
