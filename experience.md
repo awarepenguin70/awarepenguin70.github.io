@@ -4,22 +4,16 @@ title: experience — rahul
 permalink: /experience/
 ---
 <div class="section-wrap">
-  <header class="page-intro"><span class="kicker">02 / where i've built</span><h1>experience<span style="color:#777">.</span></h1><p>software engineering, voice ai infrastructure, and the messy, rewarding parts of making production systems reliable.</p><span class="oversize-index" aria-hidden="true">02</span></header>
-  <div class="page-inner">
-    <div class="metric-strip reveal">
-      <div class="metric"><strong>$200k+</strong><span>monthly third-party voice spend before optimization</span></div>
-      <div class="metric"><strong>&lt;$60k</strong><span>monthly spend after cost reductions</span></div>
-      <div class="metric"><strong>livekit</strong><span>retell → livekit telephony migration</span></div>
-    </div>
-    <div class="timeline-item reveal"><div class="time">current / full-time</div><div><h2>sense</h2><h3>software engineer</h3>
-      <ul><li>built core components of <strong>ai receptionist</strong> and <strong>agent builder</strong>, contributing to multiple six-figure enterprise deals.</li>
-      <li>led voice ai infrastructure cost optimization, reducing monthly third-party spend from over <strong>$200k to under $60k</strong> using tts migrations, prompt caching, token optimization, and dynamic context management.</li>
-      <li>architected telephony infrastructure with <strong>twilio, livekit, and sip trunking</strong> for the strategic migration from retell to livekit, becoming a go-to engineer for telephony.</li>
-      <li>built the voice analytics dashboard and <strong>snowflake-to-rds rollup</strong> for low-latency usage analytics, pricing decisions, and overage tracking.</li>
-      <li>owned production reliability, architectural decisions, and customer escalations for voice ai.</li></ul>
-    </div></div>
-    <div class="timeline-item reveal"><div class="time">internship</div><div><h2>sense</h2><h3>software development engineer intern</h3><ul><li>contributed to production voice ai systems, backend integrations, and conversational-agent reliability.</li><li>worked across the voice and telephony stack to help ship and support real customer conversations.</li></ul></div></div>
-    <div class="timeline-item reveal"><div class="time">internship</div><div><h2>singtel</h2><h3>intern · conversational ai</h3><ul><li>worked on chatbot evaluation and conversational-ai quality assessment.</li><li>explored ways to assess model responses and improve automated evaluation workflows.</li></ul></div></div>
-    <div class="quiet-band reveal"><h3>the next chapter is always being built.</h3><a class="text-link" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/rahul-prasad-aiml/">full profile on linkedin ↗</a></div>
-  </div>
-</div>
+<header class="page-intro"><span class="kicker">02 / where i've built</span><h1>experience<span style="color:#777">.</span></h1><p>software engineering, voice ai infrastructure, and production reliability.</p><span class="oversize-index" aria-hidden="true">02</span></header>
+<div class="page-inner">
+<div class="metric-strip"><div class="metric"><strong>$200k+</strong><span>monthly voice spend before optimization</span></div><div class="metric"><strong>&lt;$60k</strong><span>monthly spend after optimization</span></div><div class="metric"><strong>$155k+</strong><span>monthly customer savings</span></div></div>
+<div class="timeline-item"><div class="time"><a href="https://www.linkedin.com/company/10695065/"><img src="https://media.licdn.com/dms/image/v2/D560BAQE_oxsmgXgWxg/company-logo_100_100/company-logo_100_100/0/1688364852102/sensehq_logo?e=1798675200&amp;v=beta&amp;t=cBGRSKUkXpTNfDUZsPXjZSHDA1W22XNWC0LqbaQ4g0I" alt="Sense logo" style="width:64px;height:64px;object-fit:contain;border-radius:8px;filter:grayscale(1);margin-bottom:16px"></a>apr 2026 — present<br>full-time</div><div><h2>sense</h2><h3>software engineer · bengaluru · on-site</h3><ul>
+<li>engineered core components of ai receptionist and agent builder, two strategic product priorities at sense, securing multiple six-figure enterprise deals and becoming one of the most sought-after voice ai capabilities among customers.</li>
+<li>developed deep expertise in telephony infrastructure, becoming the organization's go-to engineer for telephony architecture and integrations across twilio, retell, livekit, and sip trunking; architected the end-to-end infrastructure enabling sense's strategic migration from retell to livekit.</li>
+<li>led voice ai cost-optimization initiatives, reducing monthly third-party infrastructure spend from over $200k to under $60k through tts provider migrations, prompt caching, token optimization, and dynamic context management.</li>
+<li>architected and built the voice analytics dashboard with a snowflake-to-rds data rollup pipeline, enabling low-latency usage analytics, data-driven pricing decisions, and customer overage tracking, contributing to over $155k in monthly customer savings.</li>
+<li>became a go-to engineer for voice ai across the organization, owning architectural decisions, production knowledge, and critical customer escalations.</li></ul></div></div>
+<div class="timeline-item"><div class="time">oct 2025 — apr 2026<br>internship</div><div><h2>sense</h2><h3>software engineering intern</h3><ul><li>resolved 200+ customer-raised tickets, reducing mean time to resolution (mttr) by 80%. created comprehensive customer-facing documentation to simplify product understanding, troubleshooting, and self-service adoption.</li><li>established end-to-end observability for voice ai systems using datadog, grafana, and opsgenie, eliminating 400+ noisy alerts, improving p1 incident detection and resolution, and strengthening production reliability.</li></ul></div></div>
+<div class="timeline-item"><div class="time"><a href="https://www.linkedin.com/company/5334/"><img src="https://media.licdn.com/dms/image/v2/C4D0BAQEmT3lq2KZDXw/company-logo_100_100/company-logo_100_100/0/1631310381445?e=1798675200&amp;v=beta&amp;t=MMpfgUQEhkDHff_vLlMqvaCGcvDDhbxqsdOqjRdJGAc" alt="Singtel logo" style="width:64px;height:64px;object-fit:contain;border-radius:8px;filter:grayscale(1);margin-bottom:16px"></a>jun 2025 — jul 2025<br>internship</div><div><h2>singtel</h2><h3>software engineering intern · bengaluru · hybrid</h3><ul><li>designed and developed a retrieval-augmented generation (rag) pipeline that grounded chatbot responses in a verified knowledge base, reducing customer-reported llm hallucinations and improving response reliability.</li><li>trained and deployed an in-house chatbot classification model using amazon sagemaker, improving classification accuracy by 7% and reducing inference costs by over 60% while minimizing dependency on anthropic llm calls.</li></ul></div></div>
+<div class="quiet-band"><h3>the next chapter is always being built.</h3><a class="text-link" href="https://www.linkedin.com/in/rahul-prasad-aiml/">full profile on linkedin ↗</a></div>
+</div></div>
