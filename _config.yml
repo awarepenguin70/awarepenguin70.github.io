@@ -21,3 +21,5 @@ sidebar:
   - name: medium
     icon: '<i class="fa-brands fa-medium"></i>'
     link: https://medium.com/@rahul004prasad
+
+logo: /assets/img/penguin.svg
