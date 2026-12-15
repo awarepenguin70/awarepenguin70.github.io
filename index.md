@@ -1,53 +1,21 @@
 ---
 layout: default
-title: rahul — voice ai & telephony engineer
+title: rahul — toolbox
 permalink: /
 ---
 <div class="section-wrap">
-  <section class="intro-grid" aria-labelledby="hello-heading">
-    <div class="hero-content">
-      <span class="kicker">software engineer / voice ai / telephony</span>
-      <h1 class="hero-title" id="hello-heading">hey,<br>i'm <span class="stroke">rahul.</span></h1>
-      <p class="hero-copy">i build systems that <strong>listen, think, and talk.</strong><br>real-time voice ai, telephony, and backend engineering — from the first audio frame to the last api call.</p>
-      <div class="hero-actions">
-        <a class="round-arrow" aria-label="explore my work" href="{{ '/work/' | relative_url }}">↗</a>
-        <a class="text-link" href="{{ '/work/' | relative_url }}">explore what i do</a>
-        <a class="text-link" href="{{ '/experience/' | relative_url }}">my experience</a>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <canvas class="signal-field" aria-hidden="true"></canvas>
-      <div class="orbit-ring" aria-hidden="true"></div>
-      <div class="photo-frame"><img src="{{ '/assets/img/f6dcef028e6ad2e6b2ae5ae4680ee607.jpg' | relative_url }}" alt="a penguin wearing headphones and typing at a computer" fetchpriority="high"></div>
-      <span class="visual-caption">a penguin behind the keyboard / 001</span>
-    </div>
-    <div class="hero-baseline"><span>an independent corner of the internet</span><span>scroll to explore</span></div>
-  </section>
-</div>
-<div class="section-wrap">
-  <section class="statement reveal">
-    <span class="kicker">the short version</span>
-    <h2>engineering that goes <em>beyond the conversation.</em></h2>
-    <p>i work on the full journey of a voice agent: llm orchestration, speech, turn detection, sip and pstn connectivity, evaluation frameworks, and production reliability. i began in backend engineering, and python and go are still my favorite tools.</p>
-  </section>
-</div>
-<div class="section-wrap">
-  <section class="reveal">
-    <div class="feature-heading"><div><span class="kicker">explore the system</span><h2>three worlds.<br>one obsession.</h2></div><span class="meta">/ selected disciplines</span></div>
-    <div class="feature-grid">
-      <a class="feature-card" href="{{ '/work/' | relative_url }}"><span class="number">01 / voice ai</span><span class="card-arrow">↗</span>
-        <div class="card-graphic"><svg viewBox="0 0 300 110" fill="none" aria-hidden="true"><path d="M0 55h40m0 0 9-12 10 25 11-52 11 80 12-68 11 31 8-4 11-22 9 39 11-65 12 89 10-69 11 39 9-25 8 8 11-14 12 28 13-44 11 38 9-21 13 14H300" stroke-width="2"/><path d="M0 84h300" opacity=".13"/><path d="M0 26h300" opacity=".13"/></svg></div>
-        <div><h3>make it<br>sound human.</h3><p>real-time conversational agents, stt, tts, vad, turn detection, streaming, and evals.</p></div>
-      </a>
-      <a class="feature-card" href="{{ '/work/' | relative_url }}"><span class="number">02 / telephony</span><span class="card-arrow">↗</span>
-        <div class="card-graphic"><svg viewBox="0 0 300 110" fill="none" stroke-width="1" aria-hidden="true"><circle cx="150" cy="55" r="13"/><circle cx="150" cy="55" r="29" opacity=".75"/><circle cx="150" cy="55" r="47" opacity=".5"/><circle cx="150" cy="55" r="67" opacity=".3"/><circle cx="150" cy="55" r="89" opacity=".2"/><path d="M15 55h270M150 0v110" opacity=".12"/><circle cx="150" cy="55" r="3" fill="#eee" stroke="none"/></svg></div>
-        <div><h3>connect<br>every call.</h3><p>sip trunking, pstn, voip, routing, transfers, webrtc, twilio, and livekit.</p></div>
-      </a>
-      <a class="feature-card" href="{{ '/toolbox/' | relative_url }}"><span class="number">03 / backend</span><span class="card-arrow">↗</span>
-        <div class="card-graphic"><svg viewBox="0 0 300 110" fill="none" stroke-width="1.5" aria-hidden="true"><rect x="29" y="19" width="72" height="73" rx="1"/><rect x="115" y="19" width="72" height="73" rx="1"/><rect x="201" y="19" width="72" height="73" rx="1"/><path d="M43 40h45M43 52h24M43 64h36M129 40h45M129 52h24M129 64h36M215 40h45M215 52h24M215 64h36" opacity=".8"/></svg></div>
-        <div><h3>ship it.<br>keep it alive.</h3><p>python, go, async services, apis, distributed systems, and production observability.</p></div>
-      </a>
-    </div>
-  </section>
-  <section class="quiet-band reveal"><h3>the best systems feel effortless. the engineering underneath isn't.</h3><a class="round-arrow" href="{{ '/experience/' | relative_url }}" aria-label="see my experience">↗</a></section>
+  <header class="page-intro"><span class="kicker">03 / tools of the trade</span><h1>toolbox<span style="color:#777">.</span></h1><p>the platforms, protocols, languages, and engineering concepts i use to get voice systems from an idea to a real phone call.</p><span class="oversize-index" aria-hidden="true">03</span></header>
+  <div class="page-inner">
+    <p class="tagline reveal">a little bit of speech, a lot of systems thinking, and a healthy appreciation for a good debugger.</p>
+    <section class="toolbox-group reveal"><div class="group-head"><h2>voice ai &<br>conversation</h2><span class="idx">01 / 03</span></div>
+      <table class="tech-table"><tbody><tr><th scope="row">speech</th><td>stt, tts, vad, streaming audio</td></tr><tr><th scope="row">conversation</th><td>turn detection, endpointing, barge-in</td></tr><tr><th scope="row">orchestration</th><td>llm inference, tool calling, prompt caching, context management</td></tr><tr><th scope="row">platforms</th><td>livekit agents, retell ai</td></tr><tr><th scope="row">quality</th><td>voice evals, llm evals, regression testing, datadog, grafana</td></tr></tbody></table><p class="group-foot">also exploring speech-to-speech models.</p>
+    </section>
+    <section class="toolbox-group reveal"><div class="group-head"><h2>telephony &<br>real-time communication</h2><span class="idx">02 / 03</span></div>
+      <table class="tech-table"><tbody><tr><th scope="row">connectivity</th><td>sip, voip, pstn, sip trunking, did numbers, webrtc</td></tr><tr><th scope="row">call control</th><td>routing, forwarding, bridging, warm/cold transfers, dtmf, ivr</td></tr><tr><th scope="row">integrations</th><td>webhooks, media streams, status callbacks</td></tr><tr><th scope="row">operations</th><td>call quality, retries, failover, concurrency</td></tr><tr><th scope="row">platforms</th><td>twilio, livekit, retell ai</td></tr></tbody></table><p class="group-foot">also exploring sms, rcs, and messaging infrastructure.</p>
+    </section>
+    <section class="toolbox-group reveal"><div class="group-head"><h2>backend &<br>distributed systems</h2><span class="idx">03 / 03</span></div>
+      <table class="tech-table"><tbody><tr><th scope="row">languages</th><td>python, go</td></tr><tr><th scope="row">concurrency</th><td>asyncio, concurrent tasks, backpressure</td></tr><tr><th scope="row">communication</th><td>rest, websockets, webhooks, grpc</td></tr><tr><th scope="row">architecture</th><td>microservices, event-driven systems</td></tr><tr><th scope="row">data</th><td>postgresql, mysql, redis, snowflake</td></tr><tr><th scope="row">infrastructure</th><td>aws, docker, kubernetes</td></tr><tr><th scope="row">reliability</th><td>retries, idempotency, phased rollouts</td></tr><tr><th scope="row">observability</th><td>datadog, grafana, distributed tracing</td></tr></tbody></table>
+    </section>
+    <div class="quiet-band reveal"><h3>good tools matter. good judgment matters more.</h3><a class="round-arrow" href="{{ '/contact/' | relative_url }}" aria-label="get in touch">↗</a></div>
+  </div>
 </div>
