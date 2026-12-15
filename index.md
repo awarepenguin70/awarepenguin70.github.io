@@ -22,6 +22,29 @@ i also love working alongside developers: talking through architecture, prototyp
 - **performance & cost** — prompt caching, context optimization, efficient streaming, and provider optimization.
 - **backend & reliability** — async services, apis, webhooks, event-driven workflows, retries, and safe rollouts.
 
+## ✦ experience
+
+### sense — software engineer
+*full-time*
+
+- built core components of ai receptionist and agent builder, contributing to multiple six-figure enterprise deals.
+- led voice ai infrastructure cost optimization, reducing monthly third-party spend from over $200k to under $60k through tts migrations, prompt caching, and context optimization.
+- architected telephony infrastructure using twilio, livekit, and sip trunking for the migration from retell to livekit, becoming a go-to engineer for telephony.
+- built voice analytics and a snowflake-to-rds rollup pipeline for usage analytics, pricing, and overage tracking.
+- owned production reliability, voice ai architecture, and customer escalations.
+
+### sense — software development engineer intern
+
+- contributed to production voice ai systems, backend integrations, and conversational agent reliability.
+
+### singtel — intern
+
+- worked on chatbot evaluation and conversational ai quality assessment.
+
+[more on linkedin](https://www.linkedin.com/in/rahul-prasad-aiml/)
+
+---
+
 ## ☾ my little toolbox
 
 <details markdown="1">
