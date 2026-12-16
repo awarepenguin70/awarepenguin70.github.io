@@ -88,3 +88,7 @@ h1,h2,h3,.wordmark,.display,.hero-title,.page-intro h1,.contact-hero h1,.stateme
   .feature-card h3{margin:0 0 15px}
   .feature-card p{margin:0}
 }
+
+/* Monochrome brand marks in the shared site footer. */
+.footer-socials a{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.footer-socials .social-icon{display:block;width:15px;height:15px;flex:0 0 15px;fill:currentColor}
