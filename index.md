@@ -45,7 +45,7 @@ permalink: /
       </a>
       <a class="feature-card" href="{{ '/toolbox/' | relative_url }}"><span class="number">03 / voice evals</span><span class="card-arrow">↗</span>
         <div class="card-graphic"><svg viewBox="0 0 300 110" fill="none" stroke-width="1.5" aria-hidden="true"><rect x="29" y="19" width="72" height="73" rx="1"/><rect x="115" y="19" width="72" height="73" rx="1"/><rect x="201" y="19" width="72" height="73" rx="1"/><path d="M43 40h45M43 52h24M43 64h36M129 40h45M129 52h24M129 64h36M215 40h45M215 52h24M215 64h36" opacity=".8"/></svg></div>
-        <div><h3>test it.<br>trust it.</h3><p>voice evals, arize, llm-as-a-judge, and conversation quality.</p></div>
+        <div><h3>test it.<br>trust it.</h3><p>arize integrations, llm-as-a-judge, call simulations, regression testing, and conversation quality.</p></div>
       </a>
     </div>
   </section>
