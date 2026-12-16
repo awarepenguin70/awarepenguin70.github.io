@@ -43,9 +43,9 @@ permalink: /
         <div class="card-graphic"><svg viewBox="0 0 300 110" fill="none" stroke-width="1" aria-hidden="true"><circle cx="150" cy="55" r="13"/><circle cx="150" cy="55" r="29" opacity=".75"/><circle cx="150" cy="55" r="47" opacity=".5"/><circle cx="150" cy="55" r="67" opacity=".3"/><circle cx="150" cy="55" r="89" opacity=".2"/><path d="M15 55h270M150 0v110" opacity=".12"/><circle cx="150" cy="55" r="3" fill="#eee" stroke="none"/></svg></div>
         <div><h3>connect<br>every call.</h3><p>sip trunking, pstn, voip, routing, transfers, webrtc, twilio, and livekit.</p></div>
       </a>
-      <a class="feature-card" href="{{ '/toolbox/' | relative_url }}"><span class="number">03 / backend</span><span class="card-arrow">↗</span>
+      <a class="feature-card" href="{{ '/toolbox/' | relative_url }}"><span class="number">03 / voice evals</span><span class="card-arrow">↗</span>
         <div class="card-graphic"><svg viewBox="0 0 300 110" fill="none" stroke-width="1.5" aria-hidden="true"><rect x="29" y="19" width="72" height="73" rx="1"/><rect x="115" y="19" width="72" height="73" rx="1"/><rect x="201" y="19" width="72" height="73" rx="1"/><path d="M43 40h45M43 52h24M43 64h36M129 40h45M129 52h24M129 64h36M215 40h45M215 52h24M215 64h36" opacity=".8"/></svg></div>
-        <div><h3>ship it.<br>keep it alive.</h3><p>python, go, async services, apis, distributed systems, and production observability.</p></div>
+        <div><h3>test it.<br>trust it.</h3><p>voice evals, arize, intelgara, llm-as-a-judge, and conversation quality.</p></div>
       </a>
     </div>
   </section>
