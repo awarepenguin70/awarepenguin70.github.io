@@ -7,7 +7,7 @@ permalink: /contact/
   <header class="page-intro">
     <span class="kicker">04 / the other end of the line</span>
     <h1>say hello<span style="color:#777">.</span></h1>
-    <p>working on voice ai, telephony, or something weird and interesting? i love meeting people who are building things.</p>
+    <p>building something in voice ai? figuring out a telephony integration? trying to get conversational agents into production?<br><br>i'd love to talk systems, solve problems, and build something together.</p>
     <span class="oversize-index" aria-hidden="true">04</span></header>
   <div class="page-inner">
     <div class="social-list reveal">
